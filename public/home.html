@@ -550,7 +550,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     <button class="btn" type="submit">진단 신청</button>
     <div class="note" id="note"></div>
   </form>
-  <p class="mail">phillip.hong@ax-con.com</p>
+  <p class="mail">axconkr@gmail.com</p>
 </div></section>
 </main>
 
@@ -562,8 +562,8 @@ document.getElementById('lead').addEventListener('submit',function(e){
   var v=function(id){return document.getElementById(id).value.trim();};
   var body='회사명: '+v('f-co')+'\n연락처: '+v('f-contact')+'\n줄이고 싶은 업무: '+v('f-msg');
   var n=document.getElementById('note');n.style.display='block';
-  n.textContent='메일 앱이 열리지 않으면 phillip.hong@ax-con.com 으로 보내 주세요.';
-  window.location.href='mailto:phillip.hong@ax-con.com?subject='+encodeURIComponent('[무료 진단] '+v('f-co'))+'&body='+encodeURIComponent(body);
+  n.textContent='메일 앱이 열리지 않으면 axconkr@gmail.com 으로 보내 주세요.';
+  window.location.href='mailto:axconkr@gmail.com?subject='+encodeURIComponent('[무료 진단] '+v('f-co'))+'&body='+encodeURIComponent(body);
 });
 </script>
 </body>
