@@ -8,6 +8,7 @@ export const metadata: Metadata = {
     "중소기업 AI 전환(AX)을 직접 해 본 컨설턴트가 전략, 업종별 적용, 실무 자동화를 정리합니다.",
   alternates: { canonical: "/blog" },
   openGraph: {
+    images: ["/brand/og-image.png"],
     type: "website",
     title: "AX 인사이트 | AX-Consulting",
     description: "중소기업 AI 전환(AX)의 전략, 업종별 적용, 실무 자동화를 정리합니다.",

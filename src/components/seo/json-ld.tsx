@@ -2,11 +2,13 @@ export function OrganizationJsonLd() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": "https://ax-con.com/#org",
     name: "AX-Consulting",
+    alternateName: "AX컨설팅",
     url: "https://ax-con.com",
-    logo: "https://ax-con.com/logo.png",
+    logo: "https://ax-con.com/brand/icon-512.png",
     description:
-      "중소기업 맞춤 AI 자동화 컨설팅. 제조업, 의료, 전통산업 특화 솔루션으로 평균 47% 비용 절감.",
+      "중소 제조·의료·전통산업을 대상으로 업무지능화와 Physical AI 도입을 POC로 검증하고 구축하는 AI 전환(AX) 기술 컨설팅 회사.",
     email: "axcon@ax-con.com",
     address: {
       "@type": "PostalAddress",

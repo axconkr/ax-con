@@ -32,6 +32,17 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "WebSite",
+      "@id": "https://ax-con.com/#website",
+      "url": "https://ax-con.com/",
+      "name": "AX-Consulting",
+      "alternateName": "AX컨설팅",
+      "inLanguage": "ko-KR",
+      "publisher": {
+        "@id": "https://ax-con.com/#org"
+      }
+    },
+    {
       "@type": "ProfessionalService",
       "@id": "https://ax-con.com/#org",
       "name": "AX-Consulting",
@@ -106,10 +117,34 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "AX-Consulting은 무엇을 하는 회사인가요?",
+          "name": "AX(AI 전환)는 무엇인가요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "중소 제조·의료·전통산업 기업의 AI 전환을 돕는 컨설팅 회사입니다. 업무를 진단하고, 사무 업무 자동화와 설비·로봇에 AI를 붙이는 Physical AI를 POC로 검증한 뒤 구축합니다."
+            "text": "AX는 AI Transformation의 줄임말로, 회사의 사무 업무와 현장 공정에 AI를 적용해 일하는 방식을 바꾸는 것을 말합니다. AX-Consulting은 업무 하나를 골라 POC로 효과를 확인한 뒤 단계적으로 넓히는 방식으로 진행합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "업무지능화는 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "문서 작성, 사내 자료 검색, MES·ERP 데이터 조회처럼 사람이 반복하던 사무 업무를 AI가 처리하도록 바꾸는 것입니다. 기존 시스템은 그대로 두고 그 위에 AI를 연결합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "POC는 얼마나 걸리나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "현장 규모와 데이터 상태에 따라 2~4주입니다. 30분 진단 상담에서 대상 업무와 기간을 함께 정합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "어떤 업무부터 AI를 적용하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "매일 반복되고 데이터가 남는 업무부터 시작합니다. 생산일보 정리, 견적서 작성, 반복 문의 응대, 외관 검사처럼 처리 시간이나 정확도를 숫자로 잴 수 있는 업무가 첫 대상으로 좋습니다."
           }
         },
         {
@@ -117,39 +152,47 @@
           "name": "비용은 얼마인가요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "30분 진단 상담은 무료입니다. POC는 현장에 따라 2~4주로 진행하고 범위에 따라 견적을 드리며, 단일 업무 자동화 구축 프로젝트는 500만원부터 시작합니다."
+            "text": "30분 진단 상담은 무료입니다. POC는 현장에 따라 2~4주로 진행하고 범위에 따라 견적을 드리며, 단일 업무 자동화 구축은 500만 원부터 시작합니다."
           }
         },
         {
           "@type": "Question",
-          "name": "50% 환불은 어떤 조건인가요?",
+          "name": "50% 환불 조건은 무엇인가요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "POC 착수 전에 처리 시간, 정확도 같은 성공 기준을 숫자로 함께 정하고 계약서에 적습니다. POC가 끝났을 때 그 기준에 못 미치면 POC 비용의 50%를 돌려드립니다."
+            "text": "POC 착수 전에 처리 시간, 정확도 같은 성공 기준을 숫자로 정해 계약서에 적습니다. POC가 끝났을 때 그 기준에 못 미치면 POC 비용의 50%를 돌려드립니다."
           }
         },
         {
           "@type": "Question",
-          "name": "Physical AI는 무엇이고 우리 회사에도 맞나요?",
+          "name": "Physical AI가 우리 회사에도 맞나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Physical AI는 화면 속 업무가 아니라 설비, 로봇, 작업자 동작처럼 현장에서 일어나는 일에 AI를 적용하는 것입니다. 물류 이동, 외관 검사, 숙련공 노하우 전수처럼 반복되고 데이터를 모을 수 있는 공정이 있다면 검토할 수 있습니다."
+            "text": "물류 이동, 외관 검사, 숙련공 노하우 전수처럼 반복되고 데이터를 모을 수 있는 공정이 있다면 검토할 수 있습니다. 로봇 구매보다 데이터 수집과 시뮬레이션으로 효과를 먼저 확인합니다."
           }
         },
         {
           "@type": "Question",
-          "name": "회사 데이터가 외부로 나가지 않나요?",
+          "name": "회사 데이터가 밖으로 나가지 않나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "민감한 데이터는 사내에 설치하는 소형 언어모델(sLLM)이나 국내 클라우드로 구성할 수 있습니다. 개인정보는 마스킹 후 처리하도록 설계합니다."
+            "text": "민감한 데이터는 사내에 설치하는 소형 언어모델(sLLM)이나 국내 클라우드로 구성하고, 개인정보는 마스킹한 뒤 처리합니다."
           }
         },
         {
           "@type": "Question",
-          "name": "어떤 회사와 일하나요?",
+          "name": "구축 후 운영은 누가 하나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "직원 10명 이상, 매출 10억원 이상인 중소기업과 컨설팅·구축을 진행합니다. 1인 사업자와 소규모 회사는 교육 프로그램으로 안내합니다."
+            "text": "담당 직원이 직접 쓰고 고칠 수 있도록 교육과 운영 문서를 넘겨드리고, 필요하면 유지보수로 이어서 지원합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "작은 회사도 상담할 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "컨설팅·구축은 직원 10명 이상, 매출 10억 원 이상 기업과 진행합니다. 그보다 작은 사업장은 AI 벙커 3133의 교육 프로그램으로 안내해 드립니다."
           }
         }
       ]
@@ -485,6 +528,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 <section class="faq" id="faq"><div class="wrap">
   <div class="sec-head"><span class="label">FAQ</span><h2 class="h1">상담 전에 많이 묻는 질문</h2></div>
   <div class="list">
+    <details><summary>AX(AI 전환)는 무엇인가요?</summary><p>AX는 AI Transformation의 줄임말로, 회사의 사무 업무와 현장 공정에 AI를 적용해 일하는 방식을 바꾸는 것을 말합니다. AX-Consulting은 업무 하나를 골라 POC로 효과를 확인한 뒤 단계적으로 넓히는 방식으로 진행합니다.</p></details>
+    <details><summary>업무지능화는 무엇인가요?</summary><p>문서 작성, 사내 자료 검색, MES·ERP 데이터 조회처럼 사람이 반복하던 사무 업무를 AI가 처리하도록 바꾸는 것입니다. 기존 시스템은 그대로 두고 그 위에 AI를 연결합니다.</p></details>
+    <details><summary>POC는 얼마나 걸리나요?</summary><p>현장 규모와 데이터 상태에 따라 2~4주입니다. 30분 진단 상담에서 대상 업무와 기간을 함께 정합니다.</p></details>
+    <details><summary>어떤 업무부터 AI를 적용하나요?</summary><p>매일 반복되고 데이터가 남는 업무부터 시작합니다. 생산일보 정리, 견적서 작성, 반복 문의 응대, 외관 검사처럼 처리 시간이나 정확도를 숫자로 잴 수 있는 업무가 첫 대상으로 좋습니다.</p></details>
     <details><summary>비용은 얼마인가요?</summary><p>30분 진단 상담은 무료입니다. POC는 현장에 따라 2~4주로 진행하고 범위에 따라 견적을 드리며, 단일 업무 자동화 구축은 500만 원부터 시작합니다.</p></details>
     <details><summary>50% 환불 조건은 무엇인가요?</summary><p>POC 착수 전에 처리 시간, 정확도 같은 성공 기준을 숫자로 정해 계약서에 적습니다. POC가 끝났을 때 그 기준에 못 미치면 POC 비용의 50%를 돌려드립니다.</p></details>
     <details><summary>Physical AI가 우리 회사에도 맞나요?</summary><p>물류 이동, 외관 검사, 숙련공 노하우 전수처럼 반복되고 데이터를 모을 수 있는 공정이 있다면 검토할 수 있습니다. 로봇 구매보다 데이터 수집과 시뮬레이션으로 효과를 먼저 확인합니다.</p></details>

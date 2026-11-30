@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
-import { OrganizationJsonLd, LocalBusinessJsonLd } from "@/components/seo/json-ld";
-import { Chatbot } from "@/components/chatbot/chatbot";
+import { OrganizationJsonLd } from "@/components/seo/json-ld";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -11,17 +10,18 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    default: "AX-Consulting | 중소기업 AI 자동화 컨설팅",
+    default: "AX-Consulting | 중소기업 AI 전환·Physical AI 컨설팅",
     template: "%s | AX-Consulting",
   },
   description:
-    "중소기업 맞춤 AI 자동화 컨설팅. 제조업, 의료, 전통산업 특화 솔루션으로 평균 47% 비용 절감. 무료 진단으로 ROI 먼저 확인하세요.",
+    "중소 제조·의료·전통산업의 AI 전환(AX) 기술 컨설팅. 업무지능화와 Physical AI를 현장에 맞춘 2~4주 POC로 검증하고, 합의 기준 미달 시 POC 비용 50%를 환불합니다.",
   keywords: [
     "AI 자동화 컨설팅",
     "중소기업 AI 도입",
     "제조업 AI 자동화",
     "AI 교육 프로그램",
-    "n8n 자동화",
+    "Physical AI",
+    "AX 컨설팅",
     "업무 자동화",
   ],
   authors: [{ name: "AX-Consulting" }],
@@ -31,15 +31,15 @@ export const metadata: Metadata = {
     locale: "ko_KR",
     url: "https://ax-con.com",
     siteName: "AX-Consulting",
-    title: "AX-Consulting | 중소기업 AI 자동화 컨설팅",
+    title: "AX-Consulting | 중소기업 AI 전환·Physical AI 컨설팅",
     description:
-      "중소기업 맞춤 AI 자동화 컨설팅. 제조업, 의료, 전통산업 특화 솔루션으로 평균 47% 비용 절감.",
+      "중소 제조·의료·전통산업 AI 전환 기술 컨설팅. 업무지능화부터 Physical AI까지, POC로 먼저 증명합니다.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "AX-Consulting | 중소기업 AI 자동화 컨설팅",
+    title: "AX-Consulting | 중소기업 AI 전환·Physical AI 컨설팅",
     description:
-      "중소기업 맞춤 AI 자동화 컨설팅. 제조업, 의료, 전통산업 특화 솔루션으로 평균 47% 비용 절감.",
+      "중소 제조·의료·전통산업 AI 전환 기술 컨설팅. 업무지능화부터 Physical AI까지, POC로 먼저 증명합니다.",
   },
   robots: {
     index: true,
@@ -63,14 +63,12 @@ export default function RootLayout({
           href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"
         />
         <OrganizationJsonLd />
-        <LocalBusinessJsonLd />
       </head>
       <body
         className={`${inter.variable} font-sans antialiased`}
         style={{ fontFamily: "Pretendard, var(--font-inter), sans-serif" }}
       >
         {children}
-        <Chatbot />
       </body>
     </html>
   );

@@ -24,6 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     authors: [{ name: AUTHOR.name, url: AUTHOR.url }],
     alternates: { canonical: `/blog/${post.slug}` },
     openGraph: {
+      images: ["/brand/og-image.png"],
       type: "article",
       title: post.title,
       description: post.description,
@@ -63,7 +64,14 @@ export default async function PostPage({ params }: { params: Promise<Params> }) 
         url: AUTHOR.url,
         sameAs: AUTHOR.sameAs,
       },
-      publisher: { "@type": "Organization", name: "AX-Consulting", url: "https://ax-con.com" },
+      publisher: {
+        "@type": "Organization",
+        "@id": "https://ax-con.com/#org",
+        name: "AX-Consulting",
+        url: "https://ax-con.com",
+        logo: { "@type": "ImageObject", url: "https://ax-con.com/brand/icon-512.png" },
+      },
+      image: "https://ax-con.com/brand/og-image.png",
     },
     {
       "@context": "https://schema.org",
