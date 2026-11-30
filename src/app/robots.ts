@@ -17,6 +17,6 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: "*", allow: "/", disallow: ["/api/"] },
       ...AI_CRAWLERS.map((userAgent) => ({ userAgent, allow: "/" })),
     ],
-    sitemap: "https://ax-con.com/sitemap.xml",
+    sitemap: "https://www.ax-con.com/sitemap.xml",
   }
 }

@@ -4,7 +4,7 @@
 // 키는 public/<key>.txt 파일 이름에서 읽는다.
 import { readdirSync } from "node:fs"
 
-const HOST = "ax-con.com"
+const HOST = "www.ax-con.com"
 const key = readdirSync("public").map((f) => f.match(/^([a-f0-9]{32})\.txt$/)?.[1]).find(Boolean)
 if (!key) { console.error("IndexNow 키 파일(public/<32자리>.txt)이 없습니다."); process.exit(1) }
 

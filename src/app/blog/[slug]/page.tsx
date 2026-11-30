@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
       type: "article",
       title: post.title,
       description: post.description,
-      url: `https://ax-con.com/blog/${post.slug}`,
+      url: `https://www.ax-con.com/blog/${post.slug}`,
       publishedTime: post.date,
       modifiedTime: post.updated ?? post.date,
       tags: post.tags,
@@ -42,7 +42,7 @@ export default async function PostPage({ params }: { params: Promise<Params> }) 
   const post = getPost(slug)
   if (!post) notFound()
   const { prev, next } = getAdjacentPosts(slug)
-  const url = `https://ax-con.com/blog/${post.slug}`
+  const url = `https://www.ax-con.com/blog/${post.slug}`
 
   const jsonLd: Record<string, unknown>[] = [
     {
@@ -66,23 +66,23 @@ export default async function PostPage({ params }: { params: Promise<Params> }) 
       },
       publisher: {
         "@type": "Organization",
-        "@id": "https://ax-con.com/#org",
+        "@id": "https://www.ax-con.com/#org",
         name: "AX-Consulting",
-        url: "https://ax-con.com",
-        logo: { "@type": "ImageObject", url: "https://ax-con.com/brand/icon-512.png" },
+        url: "https://www.ax-con.com",
+        logo: { "@type": "ImageObject", url: "https://www.ax-con.com/brand/icon-512.png" },
       },
-      image: "https://ax-con.com/brand/og-image.png",
+      image: "https://www.ax-con.com/brand/og-image.png",
     },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "AX 인사이트", item: "https://ax-con.com/blog" },
+        { "@type": "ListItem", position: 1, name: "AX 인사이트", item: "https://www.ax-con.com/blog" },
         {
           "@type": "ListItem",
           position: 2,
           name: CATEGORIES[post.category].label,
-          item: `https://ax-con.com/blog/category/${post.category}`,
+          item: `https://www.ax-con.com/blog/category/${post.category}`,
         },
         { "@type": "ListItem", position: 3, name: post.title, item: url },
       ],

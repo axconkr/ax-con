@@ -2,7 +2,7 @@ import { MetadataRoute } from "next"
 import { CATEGORIES, getAllPosts } from "@/lib/blog"
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://ax-con.com"
+  const baseUrl = "https://www.ax-con.com"
 
   const blogEntries: MetadataRoute.Sitemap = [
     { url: `${baseUrl}/blog`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.8 },

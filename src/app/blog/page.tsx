@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     type: "website",
     title: "AX 인사이트 | AX-Consulting",
     description: "중소기업 AI 전환(AX)의 전략, 업종별 적용, 실무 자동화를 정리합니다.",
-    url: "https://ax-con.com/blog",
+    url: "https://www.ax-con.com/blog",
   },
 }
 

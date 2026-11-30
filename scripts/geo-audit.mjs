@@ -1,9 +1,9 @@
 #!/usr/bin/env node
-// ax-con.com AEO·GEO 점검. 실제 사이트(기본 https://ax-con.com)를 읽어 문제 목록을 JSON으로 낸다.
+// ax-con.com AEO·GEO 점검. 실제 사이트(기본 https://www.ax-con.com)를 읽어 문제 목록을 JSON으로 낸다.
 // 사용: node scripts/geo-audit.mjs [baseUrl] > report.json
 // 각 이슈의 fix: "auto" = 메타·구조화 데이터처럼 정해진 규칙으로 고칠 수 있는 것, "review" = 사람 확인이 필요한 것.
 
-const BASE = (process.argv[2] || "https://ax-con.com").replace(/\/$/, "")
+const BASE = (process.argv[2] || "https://www.ax-con.com").replace(/\/$/, "")
 const AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "PerplexityBot", "Google-Extended", "Yeti"]
 const OLD_PATHS = ["/about", "/cases", "/pricing", "/contact", "/services/consulting", "/industries/manufacturing"]
 const issues = []
@@ -75,7 +75,7 @@ const urls = sm.status === 200 ? [...sm.text.matchAll(/<loc>([^<]+)<\/loc>/g)].m
 if (!urls.length) add(`${BASE}/sitemap.xml`, "sitemap", "high", "auto", `사이트맵을 읽지 못함 (HTTP ${sm.status})`)
 
 for (const u of urls) {
-  const url = u.replace("https://ax-con.com", BASE)
+  const url = u.replace("https://www.ax-con.com", BASE)
   if (url.endsWith(".txt")) continue
   const r = await get(url)
   if (r.status === 308 || r.status === 301) { const r2 = await get(new URL(r.location, url).href); r.status = r2.status; r.text = r2.text }
@@ -83,7 +83,7 @@ for (const u of urls) {
   const isPost = /\/blog\/[^/]+$/.test(url) && !/\/category\//.test(url)
   const res = checkHtml(url, r.text, { isPost })
   report.pages.push({ url, ...res })
-  if (isPost && llms.status === 200 && !llms.text.includes(url.replace(BASE, "https://ax-con.com"))) {
+  if (isPost && llms.status === 200 && !llms.text.includes(url.replace(BASE, "https://www.ax-con.com"))) {
     add(url, "llms-txt", "medium", "auto", "llms.txt에 이 글이 없음 (재배포 필요)")
   }
 }

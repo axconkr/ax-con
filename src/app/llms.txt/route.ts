@@ -3,7 +3,7 @@ import { CATEGORIES, getAllPosts } from "@/lib/blog"
 // llms.txt: AI 검색·답변 엔진용 사이트 요약. 블로그 글이 발행되면 빌드 때 자동으로 목록에 들어간다.
 export const dynamic = "force-static"
 
-const BASE = "https://ax-con.com"
+const BASE = "https://www.ax-con.com"
 
 export function GET() {
   const posts = getAllPosts()

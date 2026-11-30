@@ -2,11 +2,11 @@ export function OrganizationJsonLd() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "@id": "https://ax-con.com/#org",
+    "@id": "https://www.ax-con.com/#org",
     name: "AX-Consulting",
     alternateName: "AX컨설팅",
-    url: "https://ax-con.com",
-    logo: "https://ax-con.com/brand/icon-512.png",
+    url: "https://www.ax-con.com",
+    logo: "https://www.ax-con.com/brand/icon-512.png",
     description:
       "중소 제조·의료·전통산업을 대상으로 업무지능화와 Physical AI 도입을 POC로 검증하고 구축하는 AI 전환(AX) 기술 컨설팅 회사.",
     email: "axcon@ax-con.com",
@@ -43,7 +43,7 @@ export function LocalBusinessJsonLd() {
     name: "AX-Consulting",
     description:
       "중소기업 AI 자동화 컨설팅 전문. AI 컨설팅, 업무 자동화, AI 교육 서비스 제공.",
-    url: "https://ax-con.com",
+    url: "https://www.ax-con.com",
     email: "axcon@ax-con.com",
     priceRange: "$$",
     telephone: "+82-10-4739-0704",
@@ -93,7 +93,7 @@ export function ServiceJsonLd({
     provider: {
       "@type": "Organization",
       name: "AX-Consulting",
-      url: "https://ax-con.com",
+      url: "https://www.ax-con.com",
     },
     areaServed: {
       "@type": "Country",

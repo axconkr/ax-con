@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "ko_KR",
-    url: "https://ax-con.com",
+    url: "https://www.ax-con.com",
     siteName: "AX-Consulting",
     title: "AX-Consulting | 중소기업 AI 전환·Physical AI 컨설팅",
     description:
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
-  metadataBase: new URL("https://ax-con.com"),
+  metadataBase: new URL("https://www.ax-con.com"),
 };
 
 export default function RootLayout({
