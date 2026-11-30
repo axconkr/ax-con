@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AX-Consulting | 중소기업 AI 전환·Physical AI 컨설팅 — POC로 증명</title>
+<meta name="description" content="AX-Consulting은 중소기업의 AI 전환(AX)을 진단부터 구축까지 수행하는 기술 컨설팅 회사입니다. 제조·의료·전통산업 대상, 업무 AI 자동화와 Physical AI를 현장에 맞춘 2~4주 POC로 검증하고 합의 기준 미달 시 50% 환불합니다.">
+<link rel="canonical" href="https://ax-con.com/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ax-con.com/">
+<meta property="og:site_name" content="AX-Consulting">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="AX-Consulting | AI 도입 효과를 POC로 먼저 증명합니다">
+<meta property="og:description" content="중소 제조·의료·전통산업 AI 전환 기술 컨설팅. 업무 자동화부터 Physical AI까지.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+<meta property="og:image" content="https://ax-con.com/brand/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://ax-con.com/brand/og-image.png">
+<meta name="theme-color" content="#15325c">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://ax-con.com/#org",
+      "name": "AX-Consulting",
+      "alternateName": [
+        "AX컨설팅",
+        "에이엑스컨설팅"
+      ],
+      "url": "https://ax-con.com/",
+      "logo": "https://ax-con.com/brand/icon-512.png",
+      "image": "https://ax-con.com/brand/og-image.png",
+      "email": "phillip.hong@ax-con.com",
+      "description": "중소 제조·의료·전통산업을 대상으로 업무 AI 자동화와 Physical AI 도입을 2~4주 POC로 검증하고 구축하는 AI 전환(AX) 컨설팅 회사.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "대한민국"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "서울",
+        "addressCountry": "KR"
+      },
+      "knowsAbout": [
+        "AI 전환(AX)",
+        "업무 자동화",
+        "RAG",
+        "AI 에이전트",
+        "MES+AI",
+        "ERP+AI",
+        "Physical AI",
+        "AMR",
+        "SLAM",
+        "On-device LLM",
+        "sLLM 보안"
+      ],
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "AX 진단 및 POC",
+            "description": "업무 진단, 성공 기준 합의, 현장에 따라 2~4주 안에 실제 데이터로 POC 구축·검증. 합의 기준 미달 시 POC 비용 50% 환불."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "업무 AI 구축",
+            "description": "문서·보고서 자동화, 사내 지식 검색(RAG), MES·ERP 연동 AI, 업무 AI 에이전트 구축."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Physical AI 도입",
+            "description": "설비·로봇·현장 데이터에 AI를 적용: AMR·SLAM 물류, 비전 검사, 숙련공 작업 데이터 수집과 모방학습, 현장용 On-device LLM."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "임직원 AX 교육",
+            "description": "비개발 직원 대상 실무형 AI 활용 교육."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "AX-Consulting은 무엇을 하는 회사인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "중소 제조·의료·전통산업 기업의 AI 전환을 돕는 컨설팅 회사입니다. 업무를 진단하고, 사무 업무 자동화와 설비·로봇에 AI를 붙이는 Physical AI를 POC로 검증한 뒤 구축합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "비용은 얼마인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "30분 진단 상담은 무료입니다. POC는 현장에 따라 2~4주로 진행하고 범위에 따라 견적을 드리며, 단일 업무 자동화 구축 프로젝트는 500만원부터 시작합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "50% 환불은 어떤 조건인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "POC 착수 전에 처리 시간, 정확도 같은 성공 기준을 숫자로 함께 정하고 계약서에 적습니다. POC가 끝났을 때 그 기준에 못 미치면 POC 비용의 50%를 돌려드립니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Physical AI는 무엇이고 우리 회사에도 맞나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Physical AI는 화면 속 업무가 아니라 설비, 로봇, 작업자 동작처럼 현장에서 일어나는 일에 AI를 적용하는 것입니다. 물류 이동, 외관 검사, 숙련공 노하우 전수처럼 반복되고 데이터를 모을 수 있는 공정이 있다면 검토할 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "회사 데이터가 외부로 나가지 않나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "민감한 데이터는 사내에 설치하는 소형 언어모델(sLLM)이나 국내 클라우드로 구성할 수 있습니다. 개인정보는 마스킹 후 처리하도록 설계합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "어떤 회사와 일하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "직원 10명 이상, 매출 10억원 이상인 중소기업과 컨설팅·구축을 진행합니다. 1인 사업자와 소규모 회사는 교육 프로그램으로 안내합니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script><style>
+/* AX-Con Design System tokens (light) */
+:root{
+  --surface-000:#ffffff;--surface-100:#f3f5f7;--surface-200:#e6eaef;
+  --line:#d5dae0;--line-strong:#8a94a3;
+  --ink:#15171c;--ink-secondary:#4a5160;--ink-muted:#5f6775;
+  --brand:#15325c;--brand-fill:#15325c;--on-brand:#ffffff;
+  --accent:#c2410c;--data-2:#5e7a8c;--data-muted:#c9d1da;--focus:#2f62c0;
+  --font-sans:Pretendard,"Pretendard Variable","IBM Plex Sans KR","Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;
+  --measure:680px;
+  --shadow-border:0 0 0 1px rgba(21,23,28,.08),0 1px 2px -1px rgba(21,23,28,.08),0 2px 4px 0 rgba(21,23,28,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-sans);color:var(--ink);background:var(--surface-000);font-size:16px;line-height:26px;word-break:keep-all;-webkit-font-smoothing:antialiased}
+a{color:var(--brand)}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{text-wrap:balance;color:var(--ink)}
+p{text-wrap:pretty}
+.display{font-size:40px;line-height:48px;font-weight:700;letter-spacing:-.01em}
+.h1{font-size:28px;line-height:36px;font-weight:700}
+.h3{font-size:18px;line-height:26px;font-weight:600}
+.body-sm{font-size:14px;line-height:22px;color:var(--ink-secondary)}
+.caption{font-size:12px;line-height:18px;color:var(--ink-muted)}
+.label{font-size:12px;line-height:16px;font-weight:600;letter-spacing:.02em;color:var(--ink-muted)}
+.figure{font-size:36px;line-height:40px;font-weight:700;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+section{padding:64px 0}
+.alt{background:var(--surface-100)}
+.sec-head{max-width:var(--measure);margin-bottom:32px}
+.sec-head .label{display:block;margin-bottom:8px}
+.sec-head p{margin-top:8px;color:var(--ink-secondary)}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 24px;border-radius:4px;background:var(--brand-fill);color:var(--on-brand);font-weight:600;font-size:15px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:transform 150ms ease-out}
+.btn:active{transform:scale(.96)}
+.btn.sec{background:var(--surface-000);color:var(--brand);box-shadow:var(--shadow-border)}
+
+/* photo slot: real photo goes into .ph */
+.photo{margin:0}
+.ph{position:relative;background:var(--surface-200);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.ph::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(0,0,0,.10)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph .slot{font-size:13px;color:var(--ink-muted);text-align:center;padding:16px}
+.photo figcaption{margin-top:8px}
+
+header{position:sticky;top:0;z-index:10;background:var(--surface-000);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:700;font-size:20px;color:var(--ink);text-decoration:none}
+nav a{color:var(--ink-secondary);text-decoration:none;font-size:15px;margin-left:24px}
+nav .btn{color:var(--on-brand);margin-left:24px;min-height:40px;padding:0 16px}
+
+/* hero */
+.hero{padding:56px 0 64px}
+.hero .grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.hero .who{font-size:14px;font-weight:600;color:var(--brand);margin-bottom:12px}
+.hero p.lead{margin:16px 0 24px;color:var(--ink-secondary);max-width:520px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.proof{display:grid;grid-template-columns:repeat(3,auto);gap:32px;justify-content:start;margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}
+.proof .figure{color:var(--brand)}
+.proof .accent{color:var(--accent)}
+
+/* services diagram */
+figure.dia svg{width:100%;height:auto;display:block}
+figure.dia figcaption{margin-top:12px}
+figure.dia svg.m-only{display:none}
+
+/* physical ai */
+.pai .grid{display:grid;grid-template-columns:5fr 6fr;gap:48px;align-items:start}
+.uses{list-style:none;counter-reset:u}
+.uses li{counter-increment:u;display:grid;grid-template-columns:40px 1fr;padding:16px 0;border-top:1px solid var(--line)}
+.uses li:last-child{border-bottom:1px solid var(--line)}
+.uses li::before{content:counter(u,decimal-leading-zero);font-weight:700;color:var(--brand);font-variant-numeric:tabular-nums}
+.uses b{display:block;font-weight:600;font-size:17px}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);margin-top:40px;background:var(--surface-100)}
+.flow div{padding:16px 20px;position:relative}
+.flow div+div{border-left:1px solid var(--line)}
+.flow .label{display:block;margin-bottom:4px}
+.flow b{font-weight:600}
+
+/* poc */
+.poc .grid{display:grid;grid-template-columns:2fr 1fr;gap:48px;align-items:start}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{background:var(--surface-200);text-align:left;font-size:12px;font-weight:600;letter-spacing:.02em;color:var(--ink-secondary);padding:12px 16px}
+td{padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top;background:var(--surface-000)}
+td:first-child{font-weight:700;color:var(--brand);white-space:nowrap;font-variant-numeric:tabular-nums}
+.guar{background:var(--surface-000);box-shadow:var(--shadow-border);border-radius:4px;padding:24px}
+.guar .figure{color:var(--accent);font-size:36px}
+.guar p{margin-top:8px;font-size:15px;color:var(--ink-secondary)}
+
+/* why */
+.cap td:first-child{width:140px}
+.cap td:nth-child(2){color:var(--ink)}
+.cap td:last-child{color:var(--ink-secondary)}
+/* founder (unused) */
+.founder .grid{display:grid;grid-template-columns:4fr 7fr;gap:48px;align-items:start}
+.founder .ph{aspect-ratio:4/5}
+.founder .name{font-size:28px;line-height:36px;font-weight:700}
+.founder .role{color:var(--ink-muted);font-size:15px;margin:4px 0 16px}
+.founder .bio{color:var(--ink-secondary);max-width:var(--measure);margin-bottom:24px}
+.career td{font-size:14px;padding:10px 12px}
+.career td:first-child{width:72px}
+.career td:nth-child(2){font-weight:600;width:150px;color:var(--ink)}
+.career td:last-child{color:var(--ink-secondary)}
+
+/* bunker */
+.bunker .grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.bunker .ph{aspect-ratio:16/10}
+
+/* faq */
+.faq .list{max-width:820px;border-top:1px solid var(--line-strong)}
+.faq details{border-bottom:1px solid var(--line);padding:16px 0}
+.faq summary{font-size:17px;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--ink-muted)}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin-top:8px;color:var(--ink-secondary);max-width:var(--measure)}
+
+/* contact */
+.contact{background:var(--brand-fill);color:var(--on-brand)}
+.contact h2,.contact .label{color:var(--on-brand)}
+.contact .sec-head p{color:#c9d3e0}
+form{display:grid;grid-template-columns:1fr 1fr 2fr auto;gap:12px;align-items:end}
+form label{display:block;font-size:12px;font-weight:600;margin-bottom:6px;color:#c9d3e0}
+form input{width:100%;min-height:44px;padding:0 12px;border-radius:2px;border:1px solid #3c5a85;background:#1e3d6a;color:#fff;font:inherit;font-size:15px}
+form .btn{background:var(--surface-000);color:var(--brand)}
+.note{grid-column:1/-1;font-size:14px;color:#c9d3e0;display:none}
+.mail{margin-top:16px;font-size:14px;color:#c9d3e0}
+footer{padding:28px 0;font-size:13px;color:var(--ink-muted)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+@media (max-width:900px){
+  nav a:not(.btn){display:none}
+  section{padding:40px 0}
+  .hero{padding:32px 0 40px}
+  .display{font-size:30px;line-height:38px}
+  .h1{font-size:23px;line-height:31px}
+  .hero .grid,.pai .grid,.poc .grid,.founder .grid,.bunker .grid{grid-template-columns:1fr;gap:28px}
+  .proof{gap:20px}
+  .proof .figure{font-size:28px;line-height:32px}
+  figure.dia svg.d-only{display:none}figure.dia svg.m-only{display:block}
+  .flow{grid-template-columns:1fr 1fr}
+  .flow div:nth-child(3){border-left:0}
+  .flow div:nth-child(n+3){border-top:1px solid var(--line)}
+  .m-hide{display:none}
+  form{grid-template-columns:1fr}
+  .founder .ph{aspect-ratio:1/1;max-width:240px}
+  .career td:nth-child(2){width:auto}
+}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="/"><img src="/brand/logo.svg" alt="AX-Consulting" width="188" height="48" style="height:36px;width:auto;display:block"></a>
+  <nav><a href="#services">업무지능화</a><a href="#physical-ai">Physical AI</a><a href="#poc">POC</a><a href="#why">강점</a><a href="#faq">FAQ</a><a href="/blog">인사이트</a><a class="btn" href="#contact">진단 신청</a></nav>
+</div></header>
+
+<main id="top">
+
+<section class="hero"><div class="wrap grid">
+  <div>
+    <div class="who">중소 제조 · 의료 · 전통산업 AI 전환 컨설팅</div>
+    <h1 class="display">AI 도입 효과를<br>POC로 먼저 증명합니다</h1>
+    <p class="lead">AX-Consulting은 진단부터 구축·교육까지 한 팀이 책임지는 AI 전환 기술 컨설팅입니다. 사무 업무 자동화부터 설비·로봇의 Physical AI까지, 직원 10명 이상 중소기업과 일합니다.</p>
+    <div class="ctas"><a class="btn" href="#contact">무료 진단 신청</a><a class="btn sec" href="#poc">진행 방식 보기</a></div>
+    <div class="proof">
+      <div><div class="figure">30분</div><div class="caption">무료 진단</div></div>
+      <div><div class="figure">2~4주</div><div class="caption">현장 맞춤 POC</div></div>
+      <div><div class="figure accent">50%</div><div class="caption">기준 미달 시 환불</div></div>
+    </div>
+  </div>
+  <figure class="photo">
+    <div class="ph" data-slot="hero"><img src="/images/hero-field.jpg" alt="설비 옆에서 노트북으로 장비 데이터를 확인하는 엔지니어" width="1400" height="934"></div>
+    <figcaption class="caption">사진: Unsplash</figcaption>
+  </figure>
+</div></section>
+
+<section class="alt" id="services"><div class="wrap">
+  <div class="sec-head">
+    <span class="label">업무지능화</span>
+    <h2 class="h1">사무실 업무와 현장 설비를 하나의 AI 엔진으로 잇습니다</h2>
+    <p class="m-hide">문서·ERP·MES 데이터와 센서·영상 데이터를 같은 엔진에서 처리합니다. 민감한 데이터는 사내 설치형 sLLM이나 국내 클라우드에 둡니다.</p>
+  </div>
+  <figure class="dia">
+    <svg class="d-only" viewBox="0 0 1000 340" role="img" aria-label="사무실 업무 데이터와 현장 설비 데이터가 AX 엔진으로 들어가고, 엔진이 자동 처리와 제어로 돌려주며, 결과로 업무 시간 감소와 측정된 ROI가 나온다">
+      <defs><marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#15325c"/></marker></defs>
+      <g font-family="Pretendard, IBM Plex Sans KR, sans-serif">
+        <rect x="0" y="10" width="290" height="220" fill="#fff" stroke="#d5dae0"/>
+        <rect x="0" y="10" width="290" height="44" fill="#e6eaef"/>
+        <text x="20" y="38" font-size="16" font-weight="700" fill="#15171c">사무실 업무</text>
+        <g font-size="15" fill="#4a5160">
+          <text x="20" y="88">문서 · 보고서 · 견적서 작성</text><line x1="20" y1="102" x2="270" y2="102" stroke="#d5dae0"/>
+          <text x="20" y="132">사내 지식 검색 (RAG)</text><line x1="20" y1="146" x2="270" y2="146" stroke="#d5dae0"/>
+          <text x="20" y="176">MES · ERP + AI</text><line x1="20" y1="190" x2="270" y2="190" stroke="#d5dae0"/>
+          <text x="20" y="218">업무 AI 에이전트</text>
+        </g>
+        <rect x="710" y="10" width="290" height="220" fill="#fff" stroke="#d5dae0"/>
+        <rect x="710" y="10" width="290" height="44" fill="#e6eaef"/>
+        <text x="730" y="38" font-size="16" font-weight="700" fill="#15171c">현장 · 설비 (Physical AI)</text>
+        <g font-size="15" fill="#4a5160">
+          <text x="730" y="88">AMR 자재 이동 (SLAM)</text><line x1="730" y1="102" x2="980" y2="102" stroke="#d5dae0"/>
+          <text x="730" y="132">카메라 품질 검사</text><line x1="730" y1="146" x2="980" y2="146" stroke="#d5dae0"/>
+          <text x="730" y="176">숙련공 기술 데이터화</text><line x1="730" y1="190" x2="980" y2="190" stroke="#d5dae0"/>
+          <text x="730" y="218">현장 음성 AI (On-device)</text>
+        </g>
+        <rect x="380" y="50" width="240" height="140" fill="#15325c"/>
+        <g text-anchor="middle">
+          <text x="500" y="100" font-size="20" font-weight="700" fill="#fff">AX 엔진</text>
+          <text x="500" y="130" font-size="14" fill="#c9d3e0">LLM · RAG · 에이전트</text>
+          <text x="500" y="158" font-size="13" fill="#c9d3e0">사내 sLLM / 국내 클라우드</text>
+        </g>
+        <line x1="292" y1="90" x2="376" y2="90" stroke="#15325c" stroke-width="2" marker-end="url(#a2)"/>
+        <text x="334" y="80" font-size="12" fill="#5f6775" text-anchor="middle">데이터</text>
+        <line x1="378" y1="150" x2="294" y2="150" stroke="#15325c" stroke-width="2" marker-end="url(#a2)"/>
+        <text x="334" y="170" font-size="12" fill="#5f6775" text-anchor="middle">자동 처리</text>
+        <line x1="708" y1="90" x2="624" y2="90" stroke="#15325c" stroke-width="2" marker-end="url(#a2)"/>
+        <text x="666" y="80" font-size="12" fill="#5f6775" text-anchor="middle">센서 · 영상</text>
+        <line x1="622" y1="150" x2="706" y2="150" stroke="#15325c" stroke-width="2" marker-end="url(#a2)"/>
+        <text x="666" y="170" font-size="12" fill="#5f6775" text-anchor="middle">제어 · 안내</text>
+        <line x1="500" y1="190" x2="500" y2="272" stroke="#15325c" stroke-width="2" marker-end="url(#a2)"/>
+        <rect x="340" y="276" width="320" height="56" fill="#fff" stroke="#8a94a3"/>
+        <text x="500" y="310" font-size="16" font-weight="700" fill="#15325c" text-anchor="middle">줄어든 업무 시간 · 측정된 ROI</text>
+      </g>
+    </svg>
+    <svg class="m-only" viewBox="0 0 360 560" role="img" aria-label="사무실 업무와 현장 설비 데이터가 AX 엔진으로 모여 업무 시간 감소와 ROI로 이어진다">
+      <defs><marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#15325c"/></marker></defs>
+      <g font-family="Pretendard, IBM Plex Sans KR, sans-serif">
+        <rect x="10" y="10" width="280" height="150" fill="#fff" stroke="#d5dae0"/>
+        <text x="26" y="38" font-size="16" font-weight="700" fill="#15171c">사무실 업무</text>
+        <g font-size="14" fill="#4a5160"><text x="26" y="66">문서 · 보고서 작성</text><text x="26" y="92">사내 지식 검색 (RAG)</text><text x="26" y="118">MES · ERP + AI</text><text x="26" y="144">업무 AI 에이전트</text></g>
+        <rect x="10" y="176" width="280" height="150" fill="#fff" stroke="#d5dae0"/>
+        <text x="26" y="204" font-size="16" font-weight="700" fill="#15171c">현장 · 설비 (Physical AI)</text>
+        <g font-size="14" fill="#4a5160"><text x="26" y="232">AMR 자재 이동</text><text x="26" y="258">카메라 품질 검사</text><text x="26" y="284">숙련공 기술 데이터화</text><text x="26" y="310">현장 음성 AI</text></g>
+        <polyline points="290,85 330,85 330,400 264,400" fill="none" stroke="#15325c" stroke-width="2" marker-end="url(#a3)"/>
+        <line x1="150" y1="326" x2="150" y2="358" stroke="#15325c" stroke-width="2" marker-end="url(#a3)"/>
+        <rect x="40" y="362" width="220" height="76" fill="#15325c"/>
+        <text x="150" y="396" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">AX 엔진</text>
+        <text x="150" y="420" font-size="12" fill="#c9d3e0" text-anchor="middle">사내 sLLM / 국내 클라우드</text>
+        <line x1="150" y1="438" x2="150" y2="474" stroke="#15325c" stroke-width="2" marker-end="url(#a3)"/>
+        <rect x="20" y="478" width="260" height="52" fill="#fff" stroke="#8a94a3"/>
+        <text x="150" y="510" font-size="15" font-weight="700" fill="#15325c" text-anchor="middle">줄어든 시간 · 측정된 ROI</text>
+      </g>
+    </svg>
+  </figure>
+</div></section>
+
+<section class="pai" id="physical-ai"><div class="wrap">
+  <div class="sec-head">
+    <span class="label">Physical AI</span>
+    <h2 class="h1">로봇을 사기 전에, 공정 하나의 데이터로 효과를 확인합니다</h2>
+  </div>
+  <div class="grid">
+    <figure class="photo">
+      <div class="ph" data-slot="physical"><img src="/images/physical-robot.jpg" alt="자동차 조립 라인에서 작업 중인 산업용 로봇 팔" width="1400" height="933" loading="lazy"></div>
+      <figcaption class="caption">사진: Unsplash</figcaption>
+    </figure>
+    <div>
+      <ol class="uses">
+        <li><div><b>자재 이동</b><span class="body-sm">AMR과 SLAM 지도로 자재·반제품 이동을 자동화하고 MES 작업 지시와 연결합니다.</span></div></li>
+        <li><div><b>품질 검사</b><span class="body-sm">사람 눈에 의존하던 외관 검사를 카메라와 모델이 먼저 걸러냅니다.</span></div></li>
+        <li><div><b>숙련공 기술 전수</b><span class="body-sm">장인의 동작과 판단을 센서·영상으로 남겨 로봇 모방학습과 신입 교육에 씁니다.</span></div></li>
+        <li><div><b>현장 음성 AI</b><span class="body-sm">인터넷 없이 설비 옆에서 도는 소형 모델로 작업 안내와 점검 기록을 처리합니다.</span></div></li>
+      </ol>
+      <p class="caption" style="margin-top:12px">근거 경험: SK매직 AI·로봇 프로젝트 PM(AMR·SLAM·On-device LLM 자문), 삼성 해외 공장 PDM 구축</p>
+    </div>
+  </div>
+  <div class="flow">
+    <div><span class="label">STEP 1</span><b>현장 진단</b></div>
+    <div><span class="label">STEP 2</span><b>센서·영상 데이터 수집</b></div>
+    <div><span class="label">STEP 3</span><b>시뮬레이션 검증</b></div>
+    <div><span class="label">STEP 4</span><b>현장 적용 · 확산</b></div>
+  </div>
+</div></section>
+
+<section class="alt poc" id="poc"><div class="wrap">
+  <div class="sec-head">
+    <span class="label">POC</span>
+    <h2 class="h1">POC가 끝나면 보고서가 아니라 돌아가는 결과물과 숫자가 남습니다</h2>
+  </div>
+  <div class="grid">
+    <div>
+    <table>
+      <thead><tr><th>단계</th><th>하는 일</th><th class="m-hide">남는 것</th></tr></thead>
+      <tbody>
+        <tr><td>진단</td><td>업무·데이터 진단, POC 대상 선정, 성공 기준 합의</td><td class="m-hide">기준을 적은 계약서</td></tr>
+        <tr><td>설계</td><td>데이터 정리, 보안 방식(사내 설치·국내 클라우드) 확정</td><td class="m-hide">데이터·보안 설계서</td></tr>
+        <tr><td>구축</td><td>실제 데이터로 구축, 담당자와 함께 사용</td><td class="m-hide">작동하는 결과물</td></tr>
+        <tr><td>검증</td><td>합의한 기준으로 측정, ROI 산정</td><td class="m-hide">ROI 보고서 · 확산 로드맵</td></tr>
+      </tbody>
+    </table>
+    <p class="caption" style="margin-top:12px">기간은 현장 규모와 데이터 상태에 따라 2~4주로 정합니다. 진단 상담에서 확정합니다.</p>
+    </div>
+    <div class="guar">
+      <div class="figure">50%</div>
+      <div class="h3" style="margin-top:4px">기준 미달 시 POC 비용 환불</div>
+      <p>착수 전 숫자로 정한 기준(처리 시간·정확도·처리 건수)으로만 판정합니다.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="why" id="why"><div class="wrap">
+  <div class="sec-head"><span class="label">강점</span><h2 class="h1">대기업 시스템 구축 방법론을 중소기업 규모로 줄여 적용합니다</h2></div>
+  <table class="cap">
+    <thead><tr><th>역량</th><th>수행 경험</th><th class="m-hide">고객에게 남는 것</th></tr></thead>
+    <tbody>
+      <tr><td>제조 시스템</td><td>해외 공장 PLM·PDM 구축, MES·ERP 연동 AI</td><td class="m-hide">기존 시스템을 바꾸지 않고 AI를 붙이는 설계</td></tr>
+      <tr><td>Physical AI</td><td>AI·로봇 프로젝트 PM, AMR·SLAM·On-device LLM 자문</td><td class="m-hide">로봇 도입 전 데이터·시뮬레이션 검증</td></tr>
+      <tr><td>보안</td><td>국가 정보보안센터 구축, 보안관제, 사내 설치형 sLLM</td><td class="m-hide">데이터가 회사 밖으로 나가지 않는 구성</td></tr>
+      <tr><td>금융·대형 조직</td><td>국내 4대 은행 기술 컨설팅, 개발 인력 160명 조직 운영</td><td class="m-hide">단계별 확산 로드맵과 운영 체계</td></tr>
+    </tbody>
+  </table>
+  <p class="caption" style="margin-top:12px">AX-Consulting 수행 인력의 프로젝트 경력 기준. 방법론은 『AI전환의 기술』에 정리되어 있습니다.</p>
+</div></section>
+
+<section class="alt bunker" id="ai-bunker"><div class="wrap grid">
+  <figure class="photo">
+    <div class="ph" data-slot="bunker"><img src="/images/workshop.jpg" alt="발표 화면 앞에서 참가자들이 함께 실습하는 워크숍 장면" width="1400" height="787" loading="lazy"></div>
+    <figcaption class="caption">사진: Unsplash</figcaption>
+  </figure>
+  <div>
+    <span class="label">오프라인 거점</span>
+    <h2 class="h1" style="margin:8px 0">AI 벙커 3133에서 직접 만들어 봅니다</h2>
+    <p style="color:var(--ink-secondary);margin-bottom:20px">임직원 교육과 원데이 클래스를 여는 실습 공간입니다. 1인 사업자와 소규모 사업장 교육도 이곳에서 진행합니다.</p>
+    <a class="btn sec" href="https://ai-bunker3133.com" rel="noopener">공간 둘러보기</a>
+  </div>
+</div></section>
+
+<section class="faq" id="faq"><div class="wrap">
+  <div class="sec-head"><span class="label">FAQ</span><h2 class="h1">상담 전에 많이 묻는 질문</h2></div>
+  <div class="list">
+    <details><summary>비용은 얼마인가요?</summary><p>30분 진단 상담은 무료입니다. POC는 현장에 따라 2~4주로 진행하고 범위에 따라 견적을 드리며, 단일 업무 자동화 구축은 500만 원부터 시작합니다.</p></details>
+    <details><summary>50% 환불 조건은 무엇인가요?</summary><p>POC 착수 전에 처리 시간, 정확도 같은 성공 기준을 숫자로 정해 계약서에 적습니다. POC가 끝났을 때 그 기준에 못 미치면 POC 비용의 50%를 돌려드립니다.</p></details>
+    <details><summary>Physical AI가 우리 회사에도 맞나요?</summary><p>물류 이동, 외관 검사, 숙련공 노하우 전수처럼 반복되고 데이터를 모을 수 있는 공정이 있다면 검토할 수 있습니다. 로봇 구매보다 데이터 수집과 시뮬레이션으로 효과를 먼저 확인합니다.</p></details>
+    <details><summary>회사 데이터가 밖으로 나가지 않나요?</summary><p>민감한 데이터는 사내에 설치하는 소형 언어모델(sLLM)이나 국내 클라우드로 구성하고, 개인정보는 마스킹한 뒤 처리합니다.</p></details>
+    <details><summary>구축 후 운영은 누가 하나요?</summary><p>담당 직원이 직접 쓰고 고칠 수 있도록 교육과 운영 문서를 넘겨드리고, 필요하면 유지보수로 이어서 지원합니다.</p></details>
+    <details><summary>작은 회사도 상담할 수 있나요?</summary><p>컨설팅·구축은 직원 10명 이상, 매출 10억 원 이상 기업과 진행합니다. 그보다 작은 사업장은 AI 벙커 3133의 교육 프로그램으로 안내해 드립니다.</p></details>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="sec-head"><span class="label">무료 진단</span><h2 class="h1">30분이면 무엇부터 할지 정해집니다</h2><p>담당 컨설턴트가 1영업일 안에 연락드립니다.</p></div>
+  <form id="lead">
+    <div><label for="f-co">회사명</label><input id="f-co" required></div>
+    <div><label for="f-contact">연락처</label><input id="f-contact" required></div>
+    <div><label for="f-msg">가장 먼저 줄이고 싶은 업무</label><input id="f-msg" placeholder="예: 생산일보 정리에 매일 2시간"></div>
+    <button class="btn" type="submit">진단 신청</button>
+    <div class="note" id="note"></div>
+  </form>
+  <p class="mail">phillip.hong@ax-con.com</p>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span style="display:flex;align-items:center;gap:12px"><img src="/brand/mark.svg" alt="" width="24" height="24">© 2026 AX-Consulting · 중소기업 AI 전환 · Physical AI</span><span>phillip.hong@ax-con.com</span></div></footer>
+
+<script>
+document.getElementById('lead').addEventListener('submit',function(e){
+  e.preventDefault();
+  var v=function(id){return document.getElementById(id).value.trim();};
+  var body='회사명: '+v('f-co')+'\n연락처: '+v('f-contact')+'\n줄이고 싶은 업무: '+v('f-msg');
+  var n=document.getElementById('note');n.style.display='block';
+  n.textContent='메일 앱이 열리지 않으면 phillip.hong@ax-con.com 으로 보내 주세요.';
+  window.location.href='mailto:phillip.hong@ax-con.com?subject='+encodeURIComponent('[무료 진단] '+v('f-co'))+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
