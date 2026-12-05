@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   if (!c) return {}
   return {
     title: `${c.label} | AX 인사이트`,
-    description: c.description,
+    description: `${c.description} AX-Consulting의 AX 인사이트 '${c.label}' 카테고리 글 모음입니다.`,
     alternates: { canonical: `/blog/category/${category}` },
   }
 }
